@@ -21,7 +21,7 @@
     "yaml": "2.9.1"
   },
   "dependencies": {
-    "@ai-hero/sandcastle": "0.14.0",
+    "@ai-hero/sandcastle": "0.14.1",
     "@anthropic-ai/claude-code": "2.1.325",
     "playwright-core": "1.65.1"
   },
